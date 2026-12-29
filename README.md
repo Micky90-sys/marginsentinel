@@ -102,7 +102,7 @@ fabricated metrics; every number shown is computed live from the inputs.
 - [x] Failure-injection demo (`FAIL_ONCE=<agent>`)
 - [x] Test suite green (19 tests, `npm test`)
 - [ ] Public deployment — not done yet
-- [ ] Public repository — not created yet
+- [x] Public repository — this repo
 - [ ] Walkthrough video — not recorded yet
 
 ## Disclosure
