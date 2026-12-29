@@ -1,0 +1,11 @@
+# SYNTHETIC DEMO DATA - invented products and numbers for demonstration only. Not a real store catalog.
+# Same synthetic catalog as demo-catalog.json, in CSV form. Two rows are deliberately
+# malformed (missing price; wrong column count) to demonstrate ingestion rejection.
+sku,name,price,compareAt,cost,shipping,cpa
+DEMO-GLOVES,"Thermal Winter Gloves, insulated (demo)",39.99,59.99,11.50,8.50,14.20
+DEMO-HEADBAND,Bluetooth Sleep Headband (demo),44.99,69.99,13.20,8.00,31.50
+DEMO-RING,Camera Ring Remote (demo),24.99,39.99,4.10,8.20,9.80
+DEMO-PILLOW,Cervical Neck Pillow (demo),89.99,139.99,33.00,9.50,22.00
+DEMO-FIDGET,Spiky Fidget Set (demo),24.99,,15.90,8.00,
+DEMO-BROKEN,Row with a missing price (demo of rejection),,,5.00,8.00,
+DEMO-SHORT,Row with too few columns (demo of rejection),19.99
