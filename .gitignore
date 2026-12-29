@@ -1,0 +1,3 @@
+# Runtime state (run history + traces) is generated locally, not source.
+data/state.json
+node_modules/
